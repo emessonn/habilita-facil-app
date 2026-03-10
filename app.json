@@ -1,0 +1,48 @@
+{
+  "expo": {
+    "name": "habilita fácil",
+    "slug": "habilita-facil",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#E9E9EB"
+    },
+    "androidStatusBar": {
+      "barStyle": "dark-content",
+      "backgroundColor": "#E9E9EB"
+    },
+    "ios": {
+      "bundleIdentifier": "com.habilitafacil.app",
+      "infoPlist": {
+        "NSLocationWhenInUseUsageDescription": "We need your location to show nearby instructors",
+        "NSLocationAlwaysAndWhenInUseUsageDescription": "We need your location to show nearby instructors"
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#E9E9EB"
+      },
+      "package": "com.habilitafacil.app",
+      "permissions": [
+        "android.permission.ACCESS_FINE_LOCATION",
+        "android.permission.ACCESS_COARSE_LOCATION"
+      ]
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      [
+        "expo-location",
+        {
+          "locationAlwaysAndWhenInUsePermissions": "Allow habilita fácil to access your location."
+        }
+      ]
+    ]
+  }
+}

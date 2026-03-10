@@ -1,0 +1,30 @@
+export const colors = {
+  bg: '#E9E9EB',
+  surface: '#F3F3F5',
+  card: '#F2F2F4',
+  dialog: '#ECECEF',
+  overlay: '#99999988',
+  text: '#252833',
+  textMuted: '#5C6270',
+  textSoft: '#4F5362',
+  textStrong: '#3F424A',
+  line: '#C8CCD4',
+  yellow: '#E4BE00',
+  purple: '#6E4AB3',
+  purpleSoft: '#E2D6F8',
+  avatarBlue: '#8EB0E8',
+  danger: '#D04141',
+  success: '#2A8E57',
+  infoSoft: '#E3F2FD',
+  successSoft: '#E8F5E9',
+  tabMuted: '#8A8F9B',
+  black: '#111218',
+  blackPure: '#000000',
+  white: '#FFFFFF',
+}
+
+export const radii = {
+  md: 14,
+  lg: 20,
+  xl: 30,
+}
